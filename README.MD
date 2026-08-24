@@ -1,6 +1,5 @@
 # Sistema de Envíos
     Alesandra Gabriel orozco  9941-25- 1795
-    Alesandra Gabriel orozco  9941-25- 1795
 
 ## Descripción
 
